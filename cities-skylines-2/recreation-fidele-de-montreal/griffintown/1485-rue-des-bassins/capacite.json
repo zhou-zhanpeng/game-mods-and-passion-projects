@@ -1,0 +1,23 @@
+{
+  "usage": "copropriété",
+  "logements": 275,
+  "repartition_catalogue": {
+    "1": 54,
+    "2": 60,
+    "3": 8,
+    "Studio": 129,
+    "Studio+": 16,
+    "1+": 8
+  },
+  "source": "https://www.constructionsmusto.com/admin/wp-content/uploads/bass4.json",
+  "simulation": {
+    "personnes_par_logement": 1.7,
+    "occupation": 1,
+    "residents_estimes": 468
+  },
+  "commerce": {
+    "statut": "à déterminer",
+    "nombre_locaux": null,
+    "enseigne": null
+  }
+}

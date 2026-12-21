@@ -13,3 +13,19 @@
 [**55, rue Ann**](cities-skylines-2/recreation-fidele-de-montreal/griffintown/55-rue-ann/) · Projection du bâtiment de 17 étages annoncé à l’angle des rues Ann et Brennan.
 
 ![Vue du 55, rue Ann](cities-skylines-2/recreation-fidele-de-montreal/griffintown/55-rue-ann/Ann55.png)
+
+#### Centre-ville
+
+[**Le 1000 De La Gauchetière**](cities-skylines-2/recreation-fidele-de-montreal/centre-ville/1000-de-la-gauchetiere/) · Tour de bureaux de 205 m et 51 étages.
+
+![Le 1000](cities-skylines-2/recreation-fidele-de-montreal/centre-ville/1000-de-la-gauchetiere/Le1000.png)
+
+### Capacités des bâtiments
+
+| Bâtiment | Logements | Type | Population indicative |
+|---|---:|---|---:|
+| [1485, rue des Bassins](cities-skylines-2/recreation-fidele-de-montreal/griffintown/1485-rue-des-bassins/capacite.json) | 275 | Condos | 468 résidents |
+| [55, rue Ann](cities-skylines-2/recreation-fidele-de-montreal/griffintown/55-rue-ann/capacite.json) | 227 | Locatif projeté | 386 résidents |
+| [Le 1000](cities-skylines-2/recreation-fidele-de-montreal/centre-ville/1000-de-la-gauchetiere/capacite.json) | 0 | Bureaux et commerces | 3 500 occupants déclarés |
+
+Les estimations résidentielles supposent 1,7 personne par logement occupé et une occupation complète. Les fiches JSON distinguent les données publiées des hypothèses. Un local commercial générique ne représente aucune enseigne et ne compte pas comme logement.

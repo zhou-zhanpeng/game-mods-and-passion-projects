@@ -1,0 +1,12 @@
+{
+  "usage": "bureaux et commerces",
+  "logements": 0,
+  "occupants_declares": 3500,
+  "capacite_maximale": null,
+  "source": "https://le1000.com/fr/le1000/location-espaces/locaux-a-louer/",
+  "commerce": {
+    "statut": "générique",
+    "nombre_locaux": null,
+    "enseigne": null
+  }
+}

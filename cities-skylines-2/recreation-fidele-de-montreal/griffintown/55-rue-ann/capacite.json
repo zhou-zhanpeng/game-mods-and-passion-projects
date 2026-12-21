@@ -1,0 +1,26 @@
+{
+  "usage": "locatif projeté",
+  "logements": 227,
+  "source": "https://www.purimmobilia.com/projet/55-rue-ann/",
+  "repartition_actuelle": null,
+  "ancienne_version": {
+    "base": "environ 220 logements, non appliquée au total de 227",
+    "pourcentages": {
+      "studio": 15,
+      "une_chambre": 64,
+      "deux_chambres": 14,
+      "trois_chambres": 7
+    },
+    "source": "https://forum.agoramtl.com/t/55-rue-ann-17-etages/12801"
+  },
+  "simulation": {
+    "personnes_par_logement": 1.7,
+    "occupation": 1,
+    "residents_estimes": 386
+  },
+  "commerce": {
+    "statut": "à déterminer",
+    "nombre_locaux": null,
+    "enseigne": null
+  }
+}
