@@ -29,3 +29,11 @@
 | [Le 1000](cities-skylines-2/recreation-fidele-de-montreal/centre-ville/1000-de-la-gauchetiere/capacite.json) | 0 | Bureaux et commerces | 3 500 occupants déclarés |
 
 Les estimations résidentielles supposent 1,7 personne par logement occupé et une occupation complète. Les fiches JSON distinguent les données publiées des hypothèses. Un local commercial générique ne représente aucune enseigne et ne compte pas comme logement.
+
+### Gestion des commerces
+
+Le joueur choisit manuellement l’activité de chaque local. Les bâtiments et les locaux gardent leur identité quand une activité change. Le marché automatique est réservé à une version ultérieure. Les données réelles servent de point de départ et les choix du joueur se conservent séparément, par identifiant de local.
+
+Pour chaque nouvel immeuble, vérifier les commerces dans les sources disponibles. Distinguer les services privés, les équipements publics et les locaux commerciaux. Utiliser un type générique sans enseigne dans la maquette. Une information inconnue reste indéterminée. Une absence du répertoire ne prouve pas une vacance.
+
+[Inventaire du 1000](cities-skylines-2/recreation-fidele-de-montreal/centre-ville/1000-de-la-gauchetiere/commerces.json)

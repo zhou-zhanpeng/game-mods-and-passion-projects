@@ -1,0 +1,144 @@
+{
+  "date_verification": "2026-12-21",
+  "sources": [
+    "https://le1000.com/fr/plan-de-la-galerie/",
+    "https://le1000.com/fr/manger/",
+    "https://le1000.com/fr/magasiner/"
+  ],
+  "gestion": "manuelle",
+  "marche_automatique": false,
+  "locaux": [
+    {
+      "id": "1000-04",
+      "repere_plan": "04",
+      "zone": "Rez-de-chaussée",
+      "categorie": "restauration",
+      "type_initial": "restaurant italien",
+      "superficie_m2": null,
+      "capacite_accueil": null
+    },
+    {
+      "id": "1000-05",
+      "repere_plan": "05",
+      "zone": "Rez-de-chaussée",
+      "categorie": "restauration",
+      "type_initial": "café et restauration légère",
+      "superficie_m2": null,
+      "capacite_accueil": null
+    },
+    {
+      "id": "1000-07",
+      "repere_plan": "07",
+      "zone": "Rez-de-chaussée",
+      "categorie": "restauration",
+      "type_initial": "restaurant de sushis",
+      "superficie_m2": null,
+      "capacite_accueil": null
+    },
+    {
+      "id": "1000-09",
+      "repere_plan": "09",
+      "zone": "Rez-de-chaussée",
+      "categorie": "restauration",
+      "type_initial": "casse-croûte",
+      "superficie_m2": null,
+      "capacite_accueil": null
+    },
+    {
+      "id": "1000-11",
+      "repere_plan": "11",
+      "zone": "Rez-de-chaussée",
+      "categorie": "restauration",
+      "type_initial": "boulangerie-café",
+      "superficie_m2": null,
+      "capacite_accueil": null
+    },
+    {
+      "id": "1000-12",
+      "repere_plan": "12",
+      "zone": "Rez-de-chaussée",
+      "categorie": "restauration",
+      "type_initial": "restauration rapide thaïlandaise",
+      "superficie_m2": null,
+      "capacite_accueil": null
+    },
+    {
+      "id": "1000-13",
+      "repere_plan": "13",
+      "zone": "Rez-de-chaussée",
+      "categorie": "restauration",
+      "type_initial": "sandwicherie",
+      "superficie_m2": null,
+      "capacite_accueil": null
+    },
+    {
+      "id": "1000-14",
+      "repere_plan": "14",
+      "zone": "Rez-de-chaussée",
+      "categorie": "restauration",
+      "type_initial": "salades et bols",
+      "superficie_m2": null,
+      "capacite_accueil": null
+    },
+    {
+      "id": "1000-17",
+      "repere_plan": "17",
+      "zone": "Rez-de-chaussée",
+      "categorie": "restauration",
+      "type_initial": "café",
+      "superficie_m2": null,
+      "capacite_accueil": null
+    },
+    {
+      "id": "1000-18",
+      "repere_plan": "18",
+      "zone": "Rez-de-chaussée",
+      "categorie": "restauration",
+      "type_initial": "bagelerie",
+      "superficie_m2": null,
+      "capacite_accueil": null
+    },
+    {
+      "id": "1000-19",
+      "repere_plan": "19",
+      "zone": "Rez-de-chaussée",
+      "categorie": "commerce ou service",
+      "type_initial": "tabagie et presse",
+      "superficie_m2": null,
+      "capacite_accueil": null
+    },
+    {
+      "id": "1000-23",
+      "repere_plan": "23",
+      "zone": "Tunnel Bonaventure",
+      "categorie": "commerce ou service",
+      "type_initial": "nettoyage à sec",
+      "superficie_m2": null,
+      "capacite_accueil": null
+    },
+    {
+      "id": "1000-28",
+      "repere_plan": "28",
+      "zone": "Rez-de-chaussée",
+      "categorie": "restauration",
+      "type_initial": "bar à jus et smoothies",
+      "superficie_m2": null,
+      "capacite_accueil": null
+    },
+    {
+      "id": "1000-29",
+      "repere_plan": "29",
+      "zone": "Rez-de-chaussée",
+      "categorie": "commerce ou service",
+      "type_initial": "fleuriste",
+      "superficie_m2": null,
+      "capacite_accueil": null
+    }
+  ],
+  "hors_locaux": [
+    "guichets automatiques",
+    "patinoire publique",
+    "vélo-vestiaires privés",
+    "messagerie privée"
+  ]
+}

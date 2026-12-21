@@ -5,8 +5,10 @@
   "capacite_maximale": null,
   "source": "https://le1000.com/fr/le1000/location-espaces/locaux-a-louer/",
   "commerce": {
-    "statut": "générique",
+    "statut": "inventaire générique",
     "nombre_locaux": null,
-    "enseigne": null
+    "enseigne": null,
+    "inventaire": "commerces.json",
+    "nombre_reperes_plan": 14
   }
 }
