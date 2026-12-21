@@ -1,0 +1,31 @@
+{
+  "nom": "Habitat 67",
+  "secteur": "Bridge-Bonaventure",
+  "quartier": "Cité du Havre",
+  "usage": "résidentiel",
+  "logements": 146,
+  "statut_logements": "estimation à vérifier, hors décompte cadastral",
+  "logements_origine": 158,
+  "typologies_origine": 15,
+  "chambres_origine": {
+    "minimum": 1,
+    "maximum": 4
+  },
+  "repartition_actuelle": null,
+  "modules_maquette": 354,
+  "niveaux_max": 12,
+  "simulation": {
+    "personnes_par_logement": 1.7,
+    "occupation": 1,
+    "residents_estimes": 248
+  },
+  "commerce": {
+    "statut": "aucun commerce public confirmé",
+    "nombre_locaux": null,
+    "gestion": "manuelle"
+  },
+  "sources": [
+    "https://www.safdiearchitects.com/projects/habitat-67/",
+    "https://www.imtl.org/edifices/Habitat-67.php"
+  ]
+}

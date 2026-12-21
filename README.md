@@ -20,6 +20,12 @@
 
 ![Le 1000](cities-skylines-2/recreation-fidele-de-montreal/centre-ville/1000-de-la-gauchetiere/Le1000.png)
 
+#### Bridge-Bonaventure
+
+[**Habitat 67**](cities-skylines-2/recreation-fidele-de-montreal/bridge-bonaventure/habitat-67/) · Cité du Havre, ensemble résidentiel en gradins de Moshe Safdie.
+
+![Habitat 67](cities-skylines-2/recreation-fidele-de-montreal/bridge-bonaventure/habitat-67/Habitat67.png)
+
 ### Capacités des bâtiments
 
 | Bâtiment | Logements | Type | Population indicative |
@@ -27,6 +33,7 @@
 | [1485, rue des Bassins](cities-skylines-2/recreation-fidele-de-montreal/griffintown/1485-rue-des-bassins/capacite.json) | 275 | Condos | 468 résidents |
 | [55, rue Ann](cities-skylines-2/recreation-fidele-de-montreal/griffintown/55-rue-ann/capacite.json) | 227 | Locatif projeté | 386 résidents |
 | [Le 1000](cities-skylines-2/recreation-fidele-de-montreal/centre-ville/1000-de-la-gauchetiere/capacite.json) | 0 | Bureaux et commerces | 3 500 occupants déclarés |
+| [Habitat 67](cities-skylines-2/recreation-fidele-de-montreal/bridge-bonaventure/habitat-67/capacite.json) | 146 estimés | Appartements avec terrasses | 248 résidents |
 
 Les estimations résidentielles supposent 1,7 personne par logement occupé et une occupation complète. Les fiches JSON distinguent les données publiées des hypothèses. Un local commercial générique ne représente aucune enseigne et ne compte pas comme logement.
 
