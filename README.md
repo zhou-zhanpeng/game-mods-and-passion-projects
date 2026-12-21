@@ -26,6 +26,10 @@
 
 ![Habitat 67](cities-skylines-2/recreation-fidele-de-montreal/bridge-bonaventure/habitat-67/Habitat67.png)
 
+[**Bassin Wellington · Tour emblématique**](cities-skylines-2/recreation-fidele-de-montreal/bridge-bonaventure/bassin-wellington/tour-emblematique/) · Interprétation de la vision de 2024, 40 étages.
+
+![Tour du bassin Wellington](cities-skylines-2/recreation-fidele-de-montreal/bridge-bonaventure/bassin-wellington/tour-emblematique/Wellington40.png)
+
 ### Capacités des bâtiments
 
 | Bâtiment | Logements | Type | Population indicative |
@@ -34,6 +38,7 @@
 | [55, rue Ann](cities-skylines-2/recreation-fidele-de-montreal/griffintown/55-rue-ann/capacite.json) | 227 | Locatif projeté | 386 résidents |
 | [Le 1000](cities-skylines-2/recreation-fidele-de-montreal/centre-ville/1000-de-la-gauchetiere/capacite.json) | 0 | Bureaux et commerces | 3 500 occupants déclarés |
 | [Habitat 67](cities-skylines-2/recreation-fidele-de-montreal/bridge-bonaventure/habitat-67/capacite.json) | 146 estimés | Appartements avec terrasses | 248 résidents |
+| [Tour du bassin Wellington](cities-skylines-2/recreation-fidele-de-montreal/bridge-bonaventure/bassin-wellington/tour-emblematique/capacite.json) | 360 (scénario) | Résidentiel envisagé | 612 résidents |
 
 Les estimations résidentielles supposent 1,7 personne par logement occupé et une occupation complète. Les fiches JSON distinguent les données publiées des hypothèses. Un local commercial générique ne représente aucune enseigne et ne compte pas comme logement.
 

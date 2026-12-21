@@ -1,0 +1,32 @@
+{
+  "nom": "Tour emblématique du bassin Wellington",
+  "secteur": "Bridge-Bonaventure",
+  "statut": "vision préliminaire de 2024",
+  "etages_proposes": 40,
+  "logements": null,
+  "types_logements": null,
+  "usage": "résidentiel envisagé",
+  "simulation": {
+    "hypothese": true,
+    "etages_socle": 4,
+    "etages_residentiels": 36,
+    "logements_par_etage": 10,
+    "logements_estimes": 360,
+    "personnes_par_logement": 1.7,
+    "occupation": 1,
+    "residents_estimes": 612,
+    "emprise_cases_8m": [
+      6,
+      5
+    ]
+  },
+  "commerce": {
+    "statut": "à déterminer",
+    "gestion": "manuelle",
+    "nombre_locaux": null
+  },
+  "sources": [
+    "https://kollectif.net/app/uploads/2024/04/communique-de-presse-bassin-wellington-avril-2024.pdf#page=3",
+    "https://www.clcl-sicl.ca/media/1514/download#page=7"
+  ]
+}
